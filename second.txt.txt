@@ -1,1 +1,7 @@
-this is second file
+this is second branch
+(1-git checkout -b second and 2-git switch -c second) its done the both work like create the branch and switch the branch from one to another
+                     for checking the branch we write git branch
+other way to create the branch (git branch second) and for switching we write (git checkout second or git switch second)
+                      for deleting the branch we write (git branch -d second(branch name which you want to delete)
+ 
+and another thing is that if we stay with a branch and you want to delete this branch where you stay now that branch is not deleted we must switch to another and delete the its possible
